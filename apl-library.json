@@ -1,0 +1,20 @@
+{
+  "name": "napalm",
+  "package": "napalm",
+  "version": "1.0.0",
+  "title": "مكتبة napalm — أتمتة الشبكات للغة APL",
+  "description": "أتمتة الشبكات. كلمات عربية للغة APL تلف حزمة napalm.",
+  "entry": "napalm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "napalm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "napalm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-napalm"
+}
