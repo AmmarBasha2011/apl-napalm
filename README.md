@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة napalm للغة APL
 
 أتمتة الشبكات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `napalm`.
